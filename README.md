@@ -38,3 +38,4 @@ DXVK 2.5.3 + NVTF • Place [FNV-60FPS.cmd](FNV-60FPS.cmd) beside nvse_loader.ex
 Dosyayı nvse_loader.exe yanına koyup Steam açıkken çalıştırın. Normal başlatma ile sınır kalkar. Sabit 60 FPS ölçümle doğrulanmadı.
 
 Original mods belong to their respective authors. See the linked source pages in mods.json for downloads and credits.
+
