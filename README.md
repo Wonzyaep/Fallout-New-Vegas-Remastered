@@ -18,13 +18,13 @@ Doc Mitchell'ın evinden çıkıp Strip'e doğru yola koyulun. Wonzy'nin Ana Hik
 
 ### Kurulum
 
+1. Tüm resmî DLC’leri kurun ve oyunu bir kez başlatın. Kayıtlarınızı yedekleyin, ayrı bir Vortex profili açın ve xNVSE, 4 GB desteği ile NVTF’yi kontrol edin.
 2. [Fallout New Vegas Remastered koleksiyonunu açın](https://www.nexusmods.com/games/newvegas/collections/q8dqxd). **Add collection** düğmesine basın ve Vortex’te kurulumu başlatın.
 3. Kurulum tamamlanınca **Deploy Mods** düğmesine basın. Eksik bağımlılıkları giderin ve kendi kurulumunuza göre LOD üretin.
-3. [Çakışma kurallarında](rules.csv) before ve after sayıları listedeki index alanına karşılık gelir. Ortak dosyayı after tarafı sağlar. Deploy Mods sonrası [140 eklentilik örnek sırayı](loadorder-reference.txt) kontrol edin. Eksik bağımlılıkları çözün, kendi listeniz için LOD üretin.
-4. [Ana Türkçe yamayı](https://www.nexusmods.com/newvegas/mods/77290) kaynağından edinin. Ek ZIP’teki KURULUM.txt ile yalnızca kurulu modlarınıza uygun dosyaları seçin. Dört ESP bazı eşya adlarını ve Wasteland Forts görevlerini çevirir. MCM dosyalarını ayrı deneyin. Önceki bir çeviri kurulumunda açılış gecikmesi bildirildi. Tüm DLC ve modların Türkçeye çevrildiği doğrulanmadı.
+4. [Ana Türkçe yamayı](https://www.nexusmods.com/newvegas/mods/77290) kaynağından edinin. [Türkçe ek yamayı indirin](https://github.com/Wonzyaep/Fallout-New-Vegas-Remastered/raw/refs/heads/main/Wonzy-TR.zip). ZIP’teki KURULUM.txt ile yalnızca kurulu modlarınıza uygun dosyaları seçin. Dört ESP bazı eşya adlarını ve Wasteland Forts görevlerini çevirir. MCM dosyalarını ayrı deneyin. Önceki bir çeviri kurulumunda açılış gecikmesi bildirildi. Tüm DLC ve modların Türkçeye çevrildiği doğrulanmadı.
+5. İlk dışa aktarım temiz bilgisayarda test edilmedi. Yeni bir oyunda Goodsprings, bilek menüsü ve bina geçişlerini deneyin. Sorun olursa eski profile dönün.
 
 **Sürüm notu** — Throwverhaul ve OneTweak But Really Updated ayrı edinilebilir. Yerel görsel ve arayüz ayarları koleksiyona dahil değil. Türkçe MCM dosyaları ek ZIP’te.
-5. İlk dışa aktarım temiz bilgisayarda test edilmedi. Yeni bir oyunda Goodsprings, bilek menüsü ve bina geçişlerini deneyin. Sorun olursa eski profile dönün.
 
 ## English
 
@@ -32,9 +32,9 @@ Wonzy’s story profile keeps the original Goodsprings opening as its starting p
 
 **English players can skip Wonzy-TR.zip and all Turkish translation plugins.** Leave out any Turkish-only entries when comparing the reference order.
 
+1. Install all official DLC and launch once. Back up your saves, create a separate Vortex profile and check xNVSE, 4 GB support and NVTF.
 2. Open [Fallout New Vegas Remastered on Nexus Mods](https://www.nexusmods.com/games/newvegas/collections/q8dqxd), select **Add collection** and start the installation in Vortex.
 3. Select **Deploy Mods**, resolve missing masters and regenerate LOD for your setup. Test on a fresh save first. A clean installation has not been verified. Throwverhaul and OneTweak But Really Updated are available separately. Custom local visual and UI settings are excluded.
-3. Match [file rules](rules.csv) to the index numbers in the manifest. The after entry wins shared files. Deploy, compare the [plugin order](loadorder-reference.txt), resolve missing masters and regenerate LOD locally. Test on a fresh save before switching over. Clean installation remains unverified.
 4. For Enhanced Animations - Pip-Boy 1.21, set EnableImmersiveAnimation to 1 in Data/config/EAP_Config.ini. Set DisableWhenWeaponOut and DisableWhenInCombat to 0 to retain the animation with a drawn weapon and in combat.
 
 ### Optional 60 FPS cap / İsteğe bağlı 60 FPS sınırı
