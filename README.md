@@ -1,5 +1,7 @@
 # Fallout New Vegas Remastered
 
+![New Vegas Remastered afişi](poster.png)
+
 Fallout: New Vegas'ın **orijinal ana hikâyesini ve Goodsprings başlangıcını** koruyan mod koleksiyonu. Hareket ve animasyonları Fallout 4'e yaklaştırmayı hedefler. Silah mekanikleri, modelleri ve animasyonları kapsamlı biçimde yeniler. Işıklandırma, çevre dokuları, uzak manzara, mini harita ve bilekten açılan Pip-Boy da geliştirilmiştir.
 
 **[Mod paketini Nexus Mods üzerinden kur](https://www.nexusmods.com/games/newvegas/collections/q8dqxd)**
